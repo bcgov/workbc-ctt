@@ -15,7 +15,7 @@ WorkBC Career Transition Tool
 
 ## Backend Setup
 * Install prerequisites
-* Open Microsoft SQL Server Management Studio
+* Open Microsoft SQL Server Management Studio (SSMS)
 * Connect to your localhost server
 * On Microsoft SQL Server Management Studio, right-click on Databases and “Restore Database…”
 * Select “Device” option and restore a backup of the CTT database.
