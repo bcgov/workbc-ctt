@@ -33,7 +33,7 @@ dotnet run
 
 ![Screenshot of Swagger UI showing /Occupations endpoint.](setup2.png)
 
-* You should receive a response code of 200 with following output:
+* You should receive a response code of 200 with the following output:
 
 ![Screenshot of Swagger UI showing endpoint output.](setup3.png)
 
