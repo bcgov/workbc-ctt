@@ -1,4 +1,4 @@
-WorkBC Career Transition Tool
+WorkBC Career Transition Tool (legacy)
 =============================
 
 ![Screenshot of application front page.](screenshot.png)
