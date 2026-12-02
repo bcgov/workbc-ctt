@@ -19,7 +19,7 @@ WorkBC Career Transition Tool
 * Connect to your localhost server
 * On Microsoft SQL Server Management Studio (SSMS), right-click on Databases and “Restore Database…”
 * Select “Device” option and restore a backup of the CTT database.
-* Modify config **WorkBC Career Transition Tool API\appsettings.json** to your local database server instance and name. Also, update the source code paths as shown below:
+* Modify config **WorkBC Career Transition Tool API\appsettings.json** to reflect your local database server instance and name. Also, update the source code paths as shown below:
 
 ![Screenshot of config file appsettings.json highlighting changes to be made.](setup1.png)
 
