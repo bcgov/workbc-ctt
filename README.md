@@ -38,4 +38,4 @@ dotnet run
 ![Screenshot of Swagger UI showing endpoint output.](setup3.png)
 
 ## Frontend Setup
-Refer to the [frontend README](WorkBC%20Career%20Transition%20Tool%20WEB/careerTransitionTool/README.md).
+Please refer to the [frontend README](WorkBC%20Career%20Transition%20Tool%20WEB/careerTransitionTool/README.md).
