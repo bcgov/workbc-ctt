@@ -1,5 +1,5 @@
 WorkBC Career Transition Tool
-==============================
+=============================
 
 ![Screenshot of application front page.](screenshot.png)
 
